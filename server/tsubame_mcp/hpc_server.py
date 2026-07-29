@@ -9,7 +9,7 @@ IRI_CHECKLIST.md at the repo root.
 import shlex
 from pathlib import Path
 
-from mcp.server.fastmcp import FastMCP
+from hpc_agent_core.mcp_server import MCPServer
 
 from hpc_agent_core.middleware import (
     download_file,
@@ -21,7 +21,7 @@ from hpc_agent_core.models import CompressionType, Job, JobSpec
 from hpc_agent_core.serving import serve
 from tsubame_mcp import compute, config  # noqa: F401 -- config registers settings via configure()
 
-mcp = FastMCP("tsubame-hpc")
+mcp = MCPServer("tsubame-hpc")
 
 RESOURCE_ID = "tsubame4"
 
