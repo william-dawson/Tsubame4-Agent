@@ -162,3 +162,7 @@ experience needed:
 - **[User Guide](docs/USER_GUIDE.md)** — the full manual: how the agent workflow
   works, what you can do, worked examples, a prompt cheat-sheet, and
   troubleshooting.
+
+## License
+
+AGPL-3.0-or-later — see [LICENSE](LICENSE).
